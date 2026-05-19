@@ -19,9 +19,9 @@ A simple and interactive Rock Paper Scissors game built using **HTML, CSS, and J
 1. Choose between Rock, Paper, or Scissors
 2. The computer will randomly choose
 3. The result will be displayed:
-   - You win 🏆
-   - Computer wins 🤖
-   - Draw 🤝
+   - You win
+   - Computer wins
+   - Draw
 
 ## Live Demo
 https://a7med1084.github.io/Rock-Paper-Scissors/
@@ -37,7 +37,7 @@ project-folder/
 
 ## Future Improvements
 * Add score system
-* Add sound effects 🔊
+* Add sound effects
 * Add restart button
 * Improve UI/UX
 
