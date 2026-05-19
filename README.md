@@ -24,7 +24,7 @@ A simple and interactive Rock Paper Scissors game built using **HTML, CSS, and J
    - Draw 🤝
 
 ## Live Demo
-![Game Screenshot](./screenshot.png)
+https://a7med1084.github.io/Rock-Paper-Scissors/
 
 ## Project Structure
 project-folder/
