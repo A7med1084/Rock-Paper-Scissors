@@ -4,9 +4,10 @@ const firsHand = document.querySelector(".first-hand");
 const secondHand = document.querySelector(".second-hand");
 const items = document.querySelectorAll(".item");
 const hands = document.querySelectorAll(".hands");
-const player1 = document.querySelector(".p1");
-const player2 = document.querySelector(".p2");
 const result = document.querySelector(".text");
+const restartBtn = document.querySelector(".restart");
+
+let gameTimer;
 
 const checkTheWinner = function (index, computerChoice) {
   if (
@@ -33,7 +34,7 @@ items.forEach((item, index) => {
 
     let computerChoice = Math.trunc(Math.random() * 3);
 
-    setTimeout(() => {
+    gameTimer = setTimeout(() => {
 
       checkTheWinner(index, computerChoice);
 
@@ -46,8 +47,22 @@ items.forEach((item, index) => {
       }
       const copy1 = first.cloneNode(true);
       const copy2 = second.cloneNode(true);
-      player1.replaceWith(copy1);
-      player2.replaceWith(copy2);
+      firsHand.querySelector("i").replaceWith(copy1);
+      secondHand.querySelector("i").replaceWith(copy2);
     }, 2100);
   });
+});
+
+// restart the game back to its first state
+restartBtn.addEventListener("click", function () {
+  clearTimeout(gameTimer);
+  // stop the animation and put the two fists back
+  firsHand.classList.remove("rotate1");
+  secondHand.classList.remove("rotate2");
+  firsHand.innerHTML = '<i class="fa-regular fa-hand-back-fist p1"></i>';
+  secondHand.innerHTML = '<i class="fa-regular fa-hand-back-fist p2"></i>';
+  // reset the text and enable the buttons again
+  result.textContent = "let's start";
+  items.forEach((el) => el.classList.remove("disabled", "opacity"));
+  hands.forEach((hand) => hand.classList.remove("fix"));
 });
