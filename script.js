@@ -17,7 +17,7 @@ const checkTheWinner = function (index, computerChoice) {
   ) {
     result.textContent = "You win!!";
   } else if (index === computerChoice) {
-    result.textContent = "Same Same";
+    result.textContent = "Draw!";
   } else {
     result.textContent = "Computer win!!";
   }
